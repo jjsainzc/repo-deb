@@ -407,3 +407,35 @@ Priority: extra
 Homepage: https://hc1lnm.ddns.net
 Description: Server Util Go
 
+Package: serverutil
+Version: 1.0.120
+Architecture: amd64
+Maintainer: Jorge Sainz <jjsainzc@gmail.com>
+Installed-Size: 89003
+Depends: netcat-openbsd | netcat-traditional | ncat, curl
+Filename: ./serverutil_1.0.120_linux_amd64.deb
+Size: 41721486
+MD5sum: 24d062734009994cd0cd5191407527f3
+SHA1: 9160b44125c9aac4cbf0b1267a7307d91800df4c
+SHA256: 172248e9bf116c21fa0d70e658106e860b62901598f2de37475db4926a9662c8
+Section: optional
+Priority: extra
+Homepage: https://hc1lnm.ddns.net
+Description: Server Util Go
+
+Package: serverutil
+Version: 1.0.120
+Architecture: arm64
+Maintainer: Jorge Sainz <jjsainzc@gmail.com>
+Installed-Size: 87787
+Depends: netcat-openbsd | netcat-traditional | ncat, curl
+Filename: ./serverutil_1.0.120_linux_arm64.deb
+Size: 41045040
+MD5sum: 27eea6d6d42296200f6b83c9b050f839
+SHA1: 7cd471eea6e3c7ec7e5d1c47544c891e1d523750
+SHA256: cd3d0047ddca58f578e8730facc77bf66e31cde38c2cc97e0d0394b384d93252
+Section: optional
+Priority: extra
+Homepage: https://hc1lnm.ddns.net
+Description: Server Util Go
+
