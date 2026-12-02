@@ -217,6 +217,21 @@ Priority: extra
 Homepage: https://www.amerinet-hamradio.net
 Description: Paquete de despliegue para Apache con la app de Angular.
 
+Package: amerinet-web
+Version: 1.0.185
+Architecture: all
+Maintainer: Jorge Jesus Sainz Casalla <jjsainzc@gmail.com>
+Installed-Size: 32614
+Filename: ./amerinet-web_1.0.185_all.deb
+Size: 25625024
+MD5sum: 2ee2631e9e77ae7c543ceebd8fc72da9
+SHA1: e39a3b7a3204156e37f5a5b9b17589805937dd59
+SHA256: ad87a7fb5ff92513cc8dfc9fb542d29ddfb03494698ded3a69dd392fac332b1e
+Section: optional
+Priority: extra
+Homepage: https://www.amerinet-hamradio.net
+Description: Paquete de despliegue para Apache con la app de Angular.
+
 Package: serverutil
 Version: 1.0.120
 Architecture: amd64
