@@ -7,24 +7,24 @@ Suite: stable
 Codename: stable
 Architectures: amd64 arm64
 Components: main
-Date: Thu, 10 Dec 2026 20:09:42 UTC
+Date: Sat, 12 Dec 2026 15:01:33 UTC
 MD5Sum:
- cda18fbf115ba240b4f49f8521b7630a 11004 Packages
- a5b7ab8f5356ea93dceca30ebf11b605 2803 Packages.gz
+ 00694d1b8049556c2fb829f107975ad9 11004 Packages
+ e4b65e46d42d23bb04e95138cc7fb846 2799 Packages.gz
 SHA256:
- b7ddbf2d035c7781ab8be58f1c23f1ec1045a4e335ec46727bab2ac339d91ead 11004 Packages
- 1104b2d48d8cf261d5f55f512453ada586a63e44fbafe77b41ae41e3040c817d 2803 Packages.gz
+ 8dc880cb4aead0aadbe371cc0f191756053a1e04e3b10fef43c219f8e7f95c50 11004 Packages
+ 42483708c3a32f39ce4054a2151147152f76fcfe04fcbfc7fbd574aeb10342e2 2799 Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEEnaUbIwmch/bhRkSKUFh1jJnNcnEFAmsbBwYACgkQUFh1jJnN
-cnHsGgv+MqsUU+bvWPCZMO8/eQDcgyTeYifpz8woO9jHmxn6OTdHR0ETKxq5gocK
-BHqKeazFNGQGa2JtzVYWFZvy/PGvQQOSSfs0vO8NdR85HShH49BGW9C6dBqafr9G
-3ZAtypdkhCLMVwhHuVGnNvRfkmRNMCDn6caDTmJfj/+ggJfJv88bG7TTrZrO8mxI
-MURdK/mEQfBnnnejhuK9wNhDWjPpJ94dy1gEr7Hxrf6X5QBJG35SgSCsAbgTixF/
-ZF6DxlBiVxIyxDuxwPJRuv04zp7KvTPtmaSgtI3y/mbAtG8z5yXQlLIvNh861Gtc
-CU15lx1MDiuJHS6H4QViiRlh9KlRFg7NvslNQnnilzQWVSTsNnLLCoQLtVtjdPDj
-DdMifMjXsyUZDDfZs9ZKsaCoa7Y8oOr8Oizq1oyeSd3Dpcrdou6OgGVtTPc05Syp
-kmjSQ9QKPZv5xYX65Oarbfh9cRpkLunjJ8JLB7gIh9L0mcYsd+tmR0wiMBLUt9b5
-4AQyLuTc
-=T57n
+iQGzBAEBCgAdFiEEnaUbIwmch/bhRkSKUFh1jJnNcnEFAmsdYc0ACgkQUFh1jJnN
+cnGpywv/aCf7pb6LOijcbNdDNk8YDsPiJKrOoSwWrX3tNFTCS5gZ5TTefD7BM7kK
+h0fKdVapN5mDdgYV+M6/OepcKCMZ+eeRHYwBaUuPCe5Pcbculc3O5yeVEdKITs18
+3jyP3o7iXLMKnEAzRXHpaBzIJH1Tup+Nl0A9au0TVGmQOfavzRPRCD+nCh6ZqKax
+7oI+MSVlThBIlm78xRfSKZQ7Zfapd+Fgzcyj1JW43Yg4qd//Efd/s2FJnYWe2ehQ
+tm1qFr33LpOoFZMCUjbgnaXLvvrdw/azBAE4hjGPMKQlyR/Zjd2ya+stmgqxF0AR
+Eyu30/eV3nEorp3RIDhLnmHhQyAlkFM2T74ym/XsnfuQMQUthv1jYJbF0kOydg2j
+Byx0xApwpsa4Rn4Q5ywsjcPKoa4DzTu4agYtCy2Gl3v4+cyaRTVv9+7MWpC6jtGU
+ce22LRBA67Kb3hVmEOoHQkfNpPSznIOqEzi1NyVkLDua/SRnfwl0oS0nun33x2ak
+SDmGC+av
+=SGLC
 -----END PGP SIGNATURE-----
