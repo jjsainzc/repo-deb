@@ -1,32 +1,4 @@
 Package: ameriboard
-Version: 1.0.49
-Architecture: arm64
-Maintainer: Amerimon <support@amerinet-hamradio.net>
-Installed-Size: 8200
-Filename: ./ameriboard_1.0.49_linux_arm64.deb
-Size: 3401116
-MD5sum: 6b02263f8b73187ab4fb54246f43ae87
-SHA1: 7e8198ff59c3edebd37de6d0f476b4886f595e63
-SHA256: 20c7aa08d34424b1f26775b09d63890ea3d72532cb09fad164672c18f282f509
-Section: optional
-Priority: extra
-Description: Ameriboard reflector dashboard with embedded Angular frontend.
-
-Package: ameriboard
-Version: 1.0.49
-Architecture: amd64
-Maintainer: Amerimon <support@amerinet-hamradio.net>
-Installed-Size: 8840
-Filename: ./ameriboard_1.0.49_linux_amd64.deb
-Size: 3745566
-MD5sum: 9f437246d6a9e87b9bb72b5ebd35741a
-SHA1: 0d50cf6151535c078e7c4dfefc42ee1c01a7dad6
-SHA256: ae563329ea0e1e6bb2f5d2b7570a19db875534f3b730f994c5d3977c174453d8
-Section: optional
-Priority: extra
-Description: Ameriboard reflector dashboard with embedded Angular frontend.
-
-Package: ameriboard
 Version: 1.0.50
 Architecture: amd64
 Maintainer: Amerimon <support@amerinet-hamradio.net>
@@ -78,6 +50,36 @@ Size: 3437098
 MD5sum: 93a03b2da2bfcf28ee06f8e78a87fb07
 SHA1: e3abd8d6f068e33acd88d808a9760802ae75f467
 SHA256: d8e8209752176aabc3cf7136edbbfa8f2ebcfc45846501191f3cc262156b1dc3
+Section: optional
+Priority: extra
+Description: Ameriboard reflector dashboard with embedded Angular frontend.
+
+Package: ameriboard
+Version: 1.0.52
+Architecture: arm64
+Maintainer: Amerimon <support@amerinet-hamradio.net>
+Installed-Size: 8328
+Depends: ffmpeg, iptables
+Filename: ./ameriboard_1.0.52_linux_arm64.deb
+Size: 3437126
+MD5sum: 63610368eb8438dd5be5cb6e152fb282
+SHA1: 446dcd3a70058118b60c16de9e69565746cb80e7
+SHA256: 50f127f4b5f4e0af611cab1e9bf0a81bd7839255568122dce39e4df5d0b6dec0
+Section: optional
+Priority: extra
+Description: Ameriboard reflector dashboard with embedded Angular frontend.
+
+Package: ameriboard
+Version: 1.0.52
+Architecture: amd64
+Maintainer: Amerimon <support@amerinet-hamradio.net>
+Installed-Size: 8932
+Depends: ffmpeg, iptables
+Filename: ./ameriboard_1.0.52_linux_amd64.deb
+Size: 3780466
+MD5sum: 29738c5d0f3f1596b79b2b35ed59fbd7
+SHA1: 0445043346c434a243beab1ae9bd70a701166b8c
+SHA256: 83a40de3aa0d2bf58cb00d9ab393f2f4ef31025a1ae6614888c4181e1dd0369d
 Section: optional
 Priority: extra
 Description: Ameriboard reflector dashboard with embedded Angular frontend.
