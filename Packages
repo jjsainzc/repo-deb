@@ -83,36 +83,6 @@ Priority: extra
 Description: Ameriboard reflector dashboard with embedded Angular frontend.
 
 Package: amerimon
-Version: 1.0.75
-Architecture: arm64
-Maintainer: Amerimon <support@amerinet-hamradio.net>
-Installed-Size: 51818
-Depends: curl, libc-bin, libnss-mdns, avahi-daemon, net-tools, ffmpeg, iproute2, iptables | firewalld, netcat-openbsd | netcat-traditional | ncat
-Filename: ./amerimon_1.0.75_linux_arm64.deb
-Size: 9106850
-MD5sum: cc74a365d33e00d80c02a4ebfbb8a8cd
-SHA1: ca2b3d5ac5afcdc11a6a41901dbda1aa1a881836
-SHA256: 5da255c0322df56f9957f004bb193c3bff33fff30ad7896e4ca90e23841f87e1
-Section: optional
-Priority: extra
-Description: Amerimon web application with embedded Angular frontend and SQLite storage.
-
-Package: amerimon
-Version: 1.0.75
-Architecture: amd64
-Maintainer: Amerimon <support@amerinet-hamradio.net>
-Installed-Size: 52790
-Depends: curl, libc-bin, libnss-mdns, avahi-daemon, net-tools, ffmpeg, iproute2, iptables | firewalld, netcat-openbsd | netcat-traditional | ncat
-Filename: ./amerimon_1.0.75_linux_amd64.deb
-Size: 9644328
-MD5sum: daa46c2af273ff2bb5eb8499d6e6b238
-SHA1: c0c2914a7f42a6c4279a891b2265314ad8255b32
-SHA256: bfaf0f5433842ae4ff8a1267b7fa701c1464e8180b952a0558bc8ec8b1fe48bb
-Section: optional
-Priority: extra
-Description: Amerimon web application with embedded Angular frontend and SQLite storage.
-
-Package: amerimon
 Version: 1.0.76
 Architecture: arm64
 Maintainer: Amerimon <support@amerinet-hamradio.net>
@@ -172,35 +142,35 @@ Section: optional
 Priority: extra
 Description: Amerimon web application with embedded Angular frontend and SQLite storage.
 
-Package: amerinet-web
-Version: 1.0.187
-Architecture: all
-Maintainer: Jorge Jesus Sainz Casalla <jjsainzc@gmail.com>
-Installed-Size: 32716
-Filename: ./amerinet-web_1.0.187_all.deb
-Size: 25661620
-MD5sum: 165622334306e1573fdc3ed7f8282937
-SHA1: 8434fdf490abc9462439eca28cdc2a73baf48e8d
-SHA256: 16eb36f89f2ac9531b70754892b8ff6d1bd07271f740e657342700ce6c4a2c8d
+Package: amerimon
+Version: 1.0.78
+Architecture: amd64
+Maintainer: Amerimon <support@amerinet-hamradio.net>
+Installed-Size: 52838
+Depends: curl, libc-bin, libnss-mdns, avahi-daemon, net-tools, ffmpeg, iproute2, iptables | firewalld, netcat-openbsd | netcat-traditional | ncat
+Filename: ./amerimon_1.0.78_linux_amd64.deb
+Size: 9659294
+MD5sum: f791898874ad99d7423892d22838190d
+SHA1: 80dd094644636a1d47f1d0da899c10437c64b439
+SHA256: 7d22e1453b0696e48e00bc95df0264f47063bd5df2fd8bff84015f85bc4285b8
 Section: optional
 Priority: extra
-Homepage: https://www.amerinet-hamradio.net
-Description: Paquete de despliegue para Apache con la app de Angular.
+Description: Amerimon web application with embedded Angular frontend and SQLite storage.
 
-Package: amerinet-web
-Version: 1.0.188
-Architecture: all
-Maintainer: Jorge Jesus Sainz Casalla <jjsainzc@gmail.com>
-Installed-Size: 32716
-Filename: ./amerinet-web_1.0.188_all.deb
-Size: 25661626
-MD5sum: 7bfc608c339f282016cd61b46113ff89
-SHA1: a5c8bc2aae1f81ab1b51a717292ec2357e116680
-SHA256: 43ded589abb351c2341b99960032d2eceb96192ceaca27738721bd5f34cc33be
+Package: amerimon
+Version: 1.0.78
+Architecture: arm64
+Maintainer: Amerimon <support@amerinet-hamradio.net>
+Installed-Size: 51882
+Depends: curl, libc-bin, libnss-mdns, avahi-daemon, net-tools, ffmpeg, iproute2, iptables | firewalld, netcat-openbsd | netcat-traditional | ncat
+Filename: ./amerimon_1.0.78_linux_arm64.deb
+Size: 9115098
+MD5sum: e49362f03d04e2fd949a174218f1805f
+SHA1: 4d9253353206d29757bf190926aa6a590e6d8499
+SHA256: 3f960ecb577d58c1780058d8078b93386b140ff4319184e5d51681dd19104204
 Section: optional
 Priority: extra
-Homepage: https://www.amerinet-hamradio.net
-Description: Paquete de despliegue para Apache con la app de Angular.
+Description: Amerimon web application with embedded Angular frontend and SQLite storage.
 
 Package: amerinet-web
 Version: 1.0.189
