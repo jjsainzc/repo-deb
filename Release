@@ -4,10 +4,10 @@ Suite: stable
 Codename: stable
 Architectures: amd64 arm64
 Components: main
-Date: Wed, 16 Dec 2026 12:59:16 UTC
+Date: Sat, 26 Dec 2026 23:45:22 UTC
 MD5Sum:
- 813a2b00abae87bcf858094a30800296 11004 Packages
- 9266f5d6be6c94f1b85132ed8140226a 2805 Packages.gz
+ a1ade24a2e52c5aef3ac3d2b468ea4c2 11004 Packages
+ 3e92c2719b4b713d9efae6900d0b9417 2816 Packages.gz
 SHA256:
- 744906ecedd7bff0d8a2ddc9cfebdbb05276e6e924cf7785bcbd5c96ee42de7d 11004 Packages
- 50d76ac23cb42a64bb652f045934718ef753a117c953cc1d1877cfa4be0e31d8 2805 Packages.gz
+ 9bedca9e54cf40fd7af41b31b876eff78b89fba6d283be81d2119e047362da09 11004 Packages
+ 130a06c61f4a89e6eff2360111a70d0c82907acb7dc688014157d4a043ba0101 2816 Packages.gz
