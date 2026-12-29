@@ -1,32 +1,4 @@
 Package: ameriboard
-Version: 1.0.63
-Architecture: arm64
-Maintainer: Amerimon <support@amerinet-hamradio.net>
-Installed-Size: 9070
-Filename: ./ameriboard_1.0.63_linux_arm64.deb
-Size: 3746654
-MD5sum: ec73d9fbf1752171752b49cf3e4658b0
-SHA1: 1caf6090e22c48df7a778ace828e67c80769242b
-SHA256: f813cb4b26c8a6220d7c7f40da2841015c588b5d9f20875bca0b6df78fcbd79b
-Section: optional
-Priority: extra
-Description: Ameriboard reflector dashboard with embedded Angular frontend.
-
-Package: ameriboard
-Version: 1.0.63
-Architecture: amd64
-Maintainer: Amerimon <support@amerinet-hamradio.net>
-Installed-Size: 9706
-Filename: ./ameriboard_1.0.63_linux_amd64.deb
-Size: 4108344
-MD5sum: 4c8363fbcd927a2624b2b8180dd00149
-SHA1: 8cce0099bb5f2df505e015087574be60c0ff30d3
-SHA256: 38a862e42adfb59574733f5952bf7fb96a72bd5ef026b9d79a5f6386c61a6c44
-Section: optional
-Priority: extra
-Description: Ameriboard reflector dashboard with embedded Angular frontend.
-
-Package: ameriboard
 Version: 1.0.64
 Architecture: amd64
 Maintainer: Amerimon <support@amerinet-hamradio.net>
@@ -78,6 +50,34 @@ Size: 4251218
 MD5sum: da74e06063bba0dc3a8a01fc9efbf28f
 SHA1: 4b204d96ec38d0de4590e704321fd0520d5b2c07
 SHA256: 4073f75d98985663e129e0744447fc266af278632a7a7175bea330bfd463c114
+Section: optional
+Priority: extra
+Description: Ameriboard reflector dashboard with embedded Angular frontend.
+
+Package: ameriboard
+Version: 1.0.66
+Architecture: arm64
+Maintainer: Amerimon <support@amerinet-hamradio.net>
+Installed-Size: 9454
+Filename: ./ameriboard_1.0.66_linux_arm64.deb
+Size: 3874990
+MD5sum: a3c34f6b61d1b1368d001a2504e7ae00
+SHA1: 188503549e5016473d02b5e6528fb3ac8e31d186
+SHA256: 69da7e9b7d6103314d28b3fa09295f0458cf37a44d39790440f9618d292038a4
+Section: optional
+Priority: extra
+Description: Ameriboard reflector dashboard with embedded Angular frontend.
+
+Package: ameriboard
+Version: 1.0.66
+Architecture: amd64
+Maintainer: Amerimon <support@amerinet-hamradio.net>
+Installed-Size: 10042
+Filename: ./ameriboard_1.0.66_linux_amd64.deb
+Size: 4251710
+MD5sum: 79368aaed02a911fb73f21526ff51ee2
+SHA1: 66eeb33a2cc77a21d291e05658970cd3695017a5
+SHA256: 7104177f4940d7c4078df41cabc71eb6ee919102017ba79a9e4ca920a8f664b4
 Section: optional
 Priority: extra
 Description: Ameriboard reflector dashboard with embedded Angular frontend.
