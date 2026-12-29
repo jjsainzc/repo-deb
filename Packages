@@ -173,36 +173,6 @@ Priority: extra
 Description: Amerimon web application with embedded Angular frontend and SQLite storage.
 
 Package: amerinet-web
-Version: 1.0.191
-Architecture: all
-Maintainer: Jorge Jesus Sainz Casalla <jjsainzc@gmail.com>
-Installed-Size: 32739
-Filename: ./amerinet-web_1.0.191_all.deb
-Size: 25669846
-MD5sum: 38f420a9bfc8bb5c53c5651451418320
-SHA1: ffe69ec84554049b5df0767e0e862b17e41d88d3
-SHA256: b146398b866a7e7148e1f70dc8624e9acec1f6dc091d793f2123f654e0487eb9
-Section: optional
-Priority: extra
-Homepage: https://www.amerinet-hamradio.net
-Description: Paquete de despliegue para Apache con la app de Angular.
-
-Package: amerinet-web
-Version: 1.0.192
-Architecture: all
-Maintainer: Jorge Jesus Sainz Casalla <jjsainzc@gmail.com>
-Installed-Size: 32777
-Filename: ./amerinet-web_1.0.192_all.deb
-Size: 25680862
-MD5sum: 578d0d10eb09b0b40472fe24f650aab2
-SHA1: 9090f0c02d6a9836bfe8f9fbacb55c485ffa195f
-SHA256: 76e6501bfc397169121dd5691c66bcfa015d0e421a6713d2c8b1a2ecdec5470f
-Section: optional
-Priority: extra
-Homepage: https://www.amerinet-hamradio.net
-Description: Paquete de despliegue para Apache con la app de Angular.
-
-Package: amerinet-web
 Version: 1.0.193
 Architecture: all
 Maintainer: Jorge Jesus Sainz Casalla <jjsainzc@gmail.com>
@@ -232,37 +202,20 @@ Priority: extra
 Homepage: https://www.amerinet-hamradio.net
 Description: Paquete de despliegue para Apache con la app de Angular.
 
-Package: serverutil
-Version: 1.0.130
-Architecture: arm64
-Maintainer: Jorge Sainz <jjsainzc@gmail.com>
-Installed-Size: 88107
-Depends: netcat-openbsd | netcat-traditional | ncat, curl
-Filename: ./serverutil_1.0.130_linux_arm64.deb
-Size: 41146902
-MD5sum: 814e31bd1dbba016588aa360a5b852c9
-SHA1: eb3e69c9bfe094cefce5bcf14fdc48462ce8e191
-SHA256: 005ac12185d5a726de4b10b34f28e349781027fc36e6c1b09ffd2e61462aea4a
+Package: amerinet-web
+Version: 1.0.195
+Architecture: all
+Maintainer: Jorge Jesus Sainz Casalla <jjsainzc@gmail.com>
+Installed-Size: 32809
+Filename: ./amerinet-web_1.0.195_all.deb
+Size: 25709368
+MD5sum: 87386b5e0348d2f712ae1c486cf81ad0
+SHA1: d3429c33e9ca5dfab305608d1578801434cd4dd5
+SHA256: a8582d3220f3a50adc3bd2370e64bb9c901e61bf0f78ec3aa04e50dd73004327
 Section: optional
 Priority: extra
-Homepage: https://hc1lnm.ddns.net
-Description: Server Util Go
-
-Package: serverutil
-Version: 1.0.130
-Architecture: amd64
-Maintainer: Jorge Sainz <jjsainzc@gmail.com>
-Installed-Size: 89295
-Depends: netcat-openbsd | netcat-traditional | ncat, curl
-Filename: ./serverutil_1.0.130_linux_amd64.deb
-Size: 41834842
-MD5sum: c4fe1ba1c88c5589594bbcfcd7c3e499
-SHA1: 995612e2609fa9f53f5856b105876b89a4685b8e
-SHA256: c3b378882f40c44440a6372c32f78f531738bca5457e062cf049726a0340d916
-Section: optional
-Priority: extra
-Homepage: https://hc1lnm.ddns.net
-Description: Server Util Go
+Homepage: https://www.amerinet-hamradio.net
+Description: Paquete de despliegue para Apache con la app de Angular.
 
 Package: serverutil
 Version: 1.0.131
@@ -323,6 +276,38 @@ Size: 41835616
 MD5sum: c85b74e273f83d02865006b8d40b0a2a
 SHA1: cbe10ca6cf2f877782dbe9524f9b90759d51e9f4
 SHA256: 703cadcf88bf737f5d24854c7c97726b5685d84da56a59611ec3f4bb28841fba
+Section: optional
+Priority: extra
+Homepage: https://hc1lnm.ddns.net
+Description: Server Util Go
+
+Package: serverutil
+Version: 1.0.133
+Architecture: arm64
+Maintainer: Jorge Sainz <jjsainzc@gmail.com>
+Installed-Size: 88107
+Depends: netcat-openbsd | netcat-traditional | ncat, curl
+Filename: ./serverutil_1.0.133_linux_arm64.deb
+Size: 41150456
+MD5sum: c1df637cc14b765ff89d43d159142fda
+SHA1: 2a9b7bbb6ff02e5430d02ec2d20af496d402837c
+SHA256: 740389efa9b440f056a6fbc58020112799302a319cc06fb1feecd541da95c025
+Section: optional
+Priority: extra
+Homepage: https://hc1lnm.ddns.net
+Description: Server Util Go
+
+Package: serverutil
+Version: 1.0.133
+Architecture: amd64
+Maintainer: Jorge Sainz <jjsainzc@gmail.com>
+Installed-Size: 89307
+Depends: netcat-openbsd | netcat-traditional | ncat, curl
+Filename: ./serverutil_1.0.133_linux_amd64.deb
+Size: 41836618
+MD5sum: c3ea9e27f83cd6f0cae7b11eece961b6
+SHA1: e7e368a625668dac840cd85d36e1bec76fa4657d
+SHA256: fcebb92c9c4a05e9ce6239fc8f0703c3eb902f15101e45c8024507df55d3f4a2
 Section: optional
 Priority: extra
 Homepage: https://hc1lnm.ddns.net
