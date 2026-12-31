@@ -173,21 +173,6 @@ Priority: extra
 Description: Amerimon web application with embedded Angular frontend and SQLite storage.
 
 Package: amerinet-web
-Version: 1.0.195
-Architecture: all
-Maintainer: Jorge Jesus Sainz Casalla <jjsainzc@gmail.com>
-Installed-Size: 32809
-Filename: ./amerinet-web_1.0.195_all.deb
-Size: 25709368
-MD5sum: 87386b5e0348d2f712ae1c486cf81ad0
-SHA1: d3429c33e9ca5dfab305608d1578801434cd4dd5
-SHA256: a8582d3220f3a50adc3bd2370e64bb9c901e61bf0f78ec3aa04e50dd73004327
-Section: optional
-Priority: extra
-Homepage: https://www.amerinet-hamradio.net
-Description: Paquete de despliegue para Apache con la app de Angular.
-
-Package: amerinet-web
 Version: 1.0.196
 Architecture: all
 Maintainer: Jorge Jesus Sainz Casalla <jjsainzc@gmail.com>
@@ -217,37 +202,20 @@ Priority: extra
 Homepage: https://www.amerinet-hamradio.net
 Description: Paquete de despliegue para Apache con la app de Angular.
 
-Package: serverutil
-Version: 1.0.133
-Architecture: arm64
-Maintainer: Jorge Sainz <jjsainzc@gmail.com>
-Installed-Size: 88107
-Depends: netcat-openbsd | netcat-traditional | ncat, curl
-Filename: ./serverutil_1.0.133_linux_arm64.deb
-Size: 41150456
-MD5sum: c1df637cc14b765ff89d43d159142fda
-SHA1: 2a9b7bbb6ff02e5430d02ec2d20af496d402837c
-SHA256: 740389efa9b440f056a6fbc58020112799302a319cc06fb1feecd541da95c025
+Package: amerinet-web
+Version: 1.0.198
+Architecture: all
+Maintainer: Jorge Jesus Sainz Casalla <jjsainzc@gmail.com>
+Installed-Size: 32838
+Filename: ./amerinet-web_1.0.198_all.deb
+Size: 25718160
+MD5sum: 6a6b4b3530d931d0e3c34bf1e329e351
+SHA1: b0471306d469a175ef720403371e588394f118b0
+SHA256: e98e0e1387b17eb136a82757408a361388ab334fb3aeb6afdfb2f92501683f9d
 Section: optional
 Priority: extra
-Homepage: https://hc1lnm.ddns.net
-Description: Server Util Go
-
-Package: serverutil
-Version: 1.0.133
-Architecture: amd64
-Maintainer: Jorge Sainz <jjsainzc@gmail.com>
-Installed-Size: 89307
-Depends: netcat-openbsd | netcat-traditional | ncat, curl
-Filename: ./serverutil_1.0.133_linux_amd64.deb
-Size: 41836618
-MD5sum: c3ea9e27f83cd6f0cae7b11eece961b6
-SHA1: e7e368a625668dac840cd85d36e1bec76fa4657d
-SHA256: fcebb92c9c4a05e9ce6239fc8f0703c3eb902f15101e45c8024507df55d3f4a2
-Section: optional
-Priority: extra
-Homepage: https://hc1lnm.ddns.net
-Description: Server Util Go
+Homepage: https://www.amerinet-hamradio.net
+Description: Paquete de despliegue para Apache con la app de Angular.
 
 Package: serverutil
 Version: 1.0.134
@@ -308,6 +276,38 @@ Size: 41845810
 MD5sum: d6a4a0c9a575eca21e0ee0561835d8e8
 SHA1: fb4c541914b61b7acb4cf76dd3e802fc753ee55a
 SHA256: e1a7dda52f5b6c42080b5bcb579b7c117631bcf762704fb529cb906e580c0957
+Section: optional
+Priority: extra
+Homepage: https://hc1lnm.ddns.net
+Description: Server Util Go
+
+Package: serverutil
+Version: 1.0.136
+Architecture: arm64
+Maintainer: Jorge Sainz <jjsainzc@gmail.com>
+Installed-Size: 88171
+Depends: netcat-openbsd | netcat-traditional | ncat, curl
+Filename: ./serverutil_1.0.136_linux_arm64.deb
+Size: 41171830
+MD5sum: d2e0aae795854880895c681155ad895f
+SHA1: 6384f4c1789e9451ccd5d042ee2db760cd497ee8
+SHA256: 24c2f5e345aed8008796c9cf44bdaadfb7f556b6bbe43a69b33f8d9bc0e1697d
+Section: optional
+Priority: extra
+Homepage: https://hc1lnm.ddns.net
+Description: Server Util Go
+
+Package: serverutil
+Version: 1.0.136
+Architecture: amd64
+Maintainer: Jorge Sainz <jjsainzc@gmail.com>
+Installed-Size: 89383
+Depends: netcat-openbsd | netcat-traditional | ncat, curl
+Filename: ./serverutil_1.0.136_linux_amd64.deb
+Size: 41867304
+MD5sum: e0d0501aad3b11cd8cc83c73ed82817e
+SHA1: 817b9a5d5c363240bbb4f60fd9a58a632e54af13
+SHA256: 1a9c249a122e04a91df6909f649d5ddc70e4b60937db04dc64f312af0e572936
 Section: optional
 Priority: extra
 Homepage: https://hc1lnm.ddns.net
